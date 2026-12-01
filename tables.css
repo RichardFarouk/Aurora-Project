@@ -14,7 +14,7 @@ select {
     cursor: pointer;
 }
 
-#timetable-B {
+#timetable-B, #timetable-2A, #timetable-2B, #timetable-3A, #timetable-3B {
     display: none;
 }
 
